@@ -1,7 +1,7 @@
 class Vector < Formula
   desc "A High-Performance Log, Metrics, and Events Router"
   homepage "https://github.com/timberio/vector"
-  version "0.63.0"
+  version "0.64.0"
 
   on_macos do
     on_intel do
@@ -10,8 +10,8 @@ class Vector < Formula
     end
 
     on_arm do
-      url "https://install.datadoghq.com/vector/0.63.0/vector-0.63.0-arm64-apple-darwin.tar.gz" # arm64 url
-      sha256 "9ee68426941755b74c5033fdad27e87484d0c4da607c5f41b379660fa2e9db1f" # arm64 sha256
+      url "https://install.datadoghq.com/vector/0.64.0/vector-0.64.0-arm64-apple-darwin.tar.gz" # arm64 url
+      sha256 "2a17942206bbcf349865a92fe89765eaf2db1c106058d9b46754e23c0e74d68a" # arm64 sha256
     end
   end
 
